@@ -16,9 +16,9 @@ repository = "https://github.com/Query-farm/vgi-asn1"
 # single arrow/vgi-rpc resolves.
 vgi = "0.53.2"
 vgi-rpc = { version = "0.33.1", default-features = false, features = ["macros", "http"] }
-arrow-array = "59.2"
-arrow-buffer = "59.2"
-arrow-schema = "59.2"
+arrow-array = "60.2"
+arrow-buffer = "60.2"
+arrow-schema = "60.2"
 
 asn1-core = { path = "crates/asn1-core" }
 
